@@ -1,0 +1,336 @@
+{
+    "key": "group_5b54d3bb6277e",
+    "title": "GDPR Law",
+    "fields": [
+        {
+            "key": "field_5b54d3d87585a",
+            "label": "What is the GDPR Law?",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "See what a <a href=\"https:\/\/www.google.com\/search?q=lei+gdpr&ie=utf-8&oe=utf-8\" target=\"_blank\">Google<\/a> search can tell us.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_5b54d6ecea4bf",
+            "label": "Activate?",
+            "name": "wwp-gdpr_active",
+            "type": "true_false",
+            "instructions": "I am aware the options that Wolf WP Theme provides to comply with the GDPR, do not guarantee that I will be 100% in conformity, because most of the recommendations should be implemented exclusively by me.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui": 1,
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_5b54e8e7c4d46",
+            "label": "Step 1 - Cookie Consent",
+            "name": "",
+            "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_5b54d6ecea4bf",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "open": 0,
+            "multi_expand": 0,
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b54d9cf3b0a0",
+            "label": "Cookie Consent",
+            "name": "wwp-gdpr_cookie",
+            "type": "group",
+            "instructions": "Bar that will stay fixed at the bottom side of your website.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "sub_fields": [
+                {
+                    "key": "field_5b54da9d3b0a1",
+                    "label": "Message",
+                    "name": "message",
+                    "type": "wysiwyg",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "This website uses cookies and similar technologies to enhance your experience. You agree with it if you continue to use this website. Learn more in <a href=\"#\" target=\"_blank\">Privacy Policy.<\/a>",
+                    "tabs": "visual",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                },
+                {
+                    "key": "field_5b54e6ef78a18",
+                    "label": "Close button text",
+                    "name": "buttontext",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Close and Accept",
+                    "placeholder": "Close and Accept",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": ""
+                }
+            ]
+        },
+        {
+            "key": "field_5b54e9c6e4d9a",
+            "label": "Step 2 - Email Capture Consent",
+            "name": "",
+            "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_5b54d6ecea4bf",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "open": 0,
+            "multi_expand": 0,
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b54e9d8e4d9b",
+            "label": "Email Capture Consent",
+            "name": "wwp-gdpr_lead",
+            "type": "group",
+            "instructions": "Consent field to be added to email capture forms.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "sub_fields": [
+                {
+                    "key": "field_5b54e9d8e4d9c",
+                    "label": "Message",
+                    "name": "message",
+                    "type": "wysiwyg",
+                    "instructions": "Example: I agree to the <a href=\"#\" target=\"_blank\">Privacy Policy.<\/a>",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "tabs": "visual",
+                    "toolbar": "basic",
+                    "media_upload": 0,
+                    "delay": 0
+                }
+            ]
+        },
+        {
+            "key": "field_5b60712cfeba1",
+            "label": "Step 3 - Integrations",
+            "name": "",
+            "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_5b54d6ecea4bf",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "open": 0,
+            "multi_expand": 0,
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b60738ca8a35",
+            "label": "Contact Form 7",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b60ac3be773a",
+            "label": "Consent Tip",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Add a required checkbox with the following description: By using this form, you agree to our Privacy Policy.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_5b60739da8a36",
+            "label": "WordPress Comments",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b66fc54543cf",
+            "label": "Consent Tip",
+            "name": "wwp-gdpr_wpcomments",
+            "type": "wysiwyg",
+            "instructions": "Add a required checkbox with the following description: By using this form, you agree to our <a href=\"#\" target=\"_blank\">Privacy Policy.<\/a>",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_5b60745f1658b",
+            "label": "Step 4 - Basic Checklist",
+            "name": "",
+            "type": "accordion",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_5b54d6ecea4bf",
+                        "operator": "==",
+                        "value": "1"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "open": 0,
+            "multi_expand": 0,
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b60b5eabe096",
+            "label": "Tips for Compliance",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Add a consent check box, which specifically asks the user if he agrees with your Privacy Policy, data collection, data storage, etc. Example: Contact Formulars, Lead Cpature Form, Comments, etc.\r\n\r\nGet a pretty accessible Privacy Policy page. A page of Terms Use is also recommended. See an <a href=\"tools.php?wp-privacy-policy-guide\" target=\"_blank\">Example 1<\/a> and <a href=\"https:\/\/www.lp.wolfwp.com.br\/politica-de-privacidade\/\" target=\"_blank\">Example 2.<\/a>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "wolfwp-privacy"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1601296217
+}

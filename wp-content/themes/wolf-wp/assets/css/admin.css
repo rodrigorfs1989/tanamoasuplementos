@@ -1,0 +1,91 @@
+@charset "UTF-8";
+#toplevel_page_wolfwp-license .wp-menu-image{
+    margin-right: 3px !important;
+}
+
+#toplevel_page_wolfwp-license .wp-menu-image img {
+    padding: 0;
+    padding-top: 1px;
+    background-color: #663399;
+    border-radius: 50px;
+}
+
+#setting-error-tgmpa .notice-dismiss{
+    display: none;
+}
+
+.wwp-acf-head{
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+    -webkit-justify-content: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-align-items: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+    width: 100%;
+}
+
+.wwp-acf-head > .logo{
+    background: #663399;
+    padding: 20px;
+    max-width: 150px;
+    border-top-left-radius: 5px;
+}
+
+.wwp-acf-head > .logo > img{
+    max-width: 100%;
+}
+
+.wwp-acf-head > .text{
+    padding: 20px;
+    background: #333;
+    color: #fff;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+    flex: 1;
+    border-top-right-radius: 5px;
+}
+
+.wwp-acf-head > .text > p{
+    margin: 0;
+    font-size: 16px;
+}
+
+#poststuff .acf-postbox{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border: solid 1px #ccd0d4;
+}
+
+#poststuff .acf-postbox h2.ui-sortable-handle{
+    padding: 20px 12px;
+    font-size: 18px;
+}
+
+#poststuff .acf-postbox .handlediv{
+    height: 67px;
+}
+
+.wwp-gdpr-depreciated{
+    background-color: #dc3232;
+    color: #fff;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.wwp-gdpr-depreciated a{
+    color: #333;
+    font-weight: 700;
+}

@@ -1,0 +1,62 @@
+{
+    "key": "group_5980c3b50551f",
+    "title": "Page",
+    "fields": [
+        {
+            "key": "field_5980c3baabf19",
+            "label": "Hide icon in page title?",
+            "name": "lay-page_title-icon",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui": 1,
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_59978120974b0",
+            "label": "Hide informational text in the page title?",
+            "name": "lay-page-title-info",
+            "type": "true_false",
+            "instructions": "This informational text indicates whether the title in question is a category, a tag, a date, etc.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "",
+            "default_value": 0,
+            "ui": 1,
+            "ui_on_text": "",
+            "ui_off_text": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "wolfwp-license"
+            }
+        ]
+    ],
+    "menu_order": 5,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": false,
+    "description": "",
+    "modified": 1601296384
+}

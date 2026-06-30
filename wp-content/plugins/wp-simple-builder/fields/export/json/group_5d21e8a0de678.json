@@ -1,0 +1,907 @@
+{
+    "key": "group_5d21e8a0de678",
+    "title": "WP Simple Builder",
+    "fields": [
+        {
+            "key": "field_5d238f18ce8cf",
+            "label": "WP Simple Builder",
+            "name": "wpsb",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_5d238f2898def": {
+                    "key": "layout_5d238f2898def",
+                    "name": "sec",
+                    "label": "Custom Section",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_5d2492dca06ae",
+                            "label": "Content",
+                            "name": "",
+                            "type": "tab",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placement": "top",
+                            "endpoint": 0
+                        },
+                        {
+                            "key": "field_5d21e97404961",
+                            "label": "Row",
+                            "name": "row",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "collapsed": "",
+                            "min": 0,
+                            "max": 0,
+                            "layout": "block",
+                            "button_label": "Add Row",
+                            "sub_fields": [
+                                {
+                                    "key": "field_5d224302a6166",
+                                    "label": "Content",
+                                    "name": "",
+                                    "type": "tab",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "placement": "top",
+                                    "endpoint": 0
+                                },
+                                {
+                                    "key": "field_5d21fa4bc2a00",
+                                    "label": "Column",
+                                    "name": "col",
+                                    "type": "repeater",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "collapsed": "",
+                                    "min": 0,
+                                    "max": 12,
+                                    "layout": "block",
+                                    "button_label": "Add Column",
+                                    "sub_fields": [
+                                        {
+                                            "key": "field_5d22431ea6167",
+                                            "label": "Content",
+                                            "name": "",
+                                            "type": "tab",
+                                            "instructions": "",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "placement": "top",
+                                            "endpoint": 0
+                                        },
+                                        {
+                                            "key": "field_5d21fa9e6d20a",
+                                            "label": "Elements",
+                                            "name": "ele",
+                                            "type": "flexible_content",
+                                            "instructions": "",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "layouts": {
+                                                "layout_5d21faa830703": {
+                                                    "key": "layout_5d21faa830703",
+                                                    "name": "editor",
+                                                    "label": "Editor",
+                                                    "display": "block",
+                                                    "sub_fields": [
+                                                        {
+                                                            "key": "field_5d2240b46f1b3",
+                                                            "label": "Content",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d21fcb428708",
+                                                            "label": "Editor",
+                                                            "name": "edi",
+                                                            "type": "wysiwyg",
+                                                            "instructions": "",
+                                                            "required": 1,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "default_value": "",
+                                                            "tabs": "all",
+                                                            "toolbar": "full",
+                                                            "media_upload": 1,
+                                                            "delay": 1
+                                                        }
+                                                    ],
+                                                    "min": "",
+                                                    "max": ""
+                                                },
+                                                "layout_5d21fe14f0bb6": {
+                                                    "key": "layout_5d21fe14f0bb6",
+                                                    "name": "image",
+                                                    "label": "Image",
+                                                    "display": "block",
+                                                    "sub_fields": [
+                                                        {
+                                                            "key": "field_5d2240c16f1b4",
+                                                            "label": "Content",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d22367db76ad",
+                                                            "label": "Image",
+                                                            "name": "ima",
+                                                            "type": "image",
+                                                            "instructions": "",
+                                                            "required": 1,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "return_format": "array",
+                                                            "preview_size": "medium",
+                                                            "library": "all",
+                                                            "min_width": "",
+                                                            "min_height": "",
+                                                            "min_size": "",
+                                                            "max_width": "",
+                                                            "max_height": "",
+                                                            "max_size": "",
+                                                            "mime_types": ""
+                                                        },
+                                                        {
+                                                            "key": "field_5d22402238a8f",
+                                                            "label": "Options",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d4039371c450",
+                                                            "label": "Options",
+                                                            "name": "opt",
+                                                            "type": "wpsb_element_image",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "img_size": "full",
+                                                            "border_type": "none",
+                                                            "border_width_top": 0,
+                                                            "border_width_right": 0,
+                                                            "border_width_bottom": 0,
+                                                            "border_width_left": 0,
+                                                            "border_radius_top": 0,
+                                                            "border_radius_right": 0,
+                                                            "border_radius_bottom": 0,
+                                                            "border_radius_left": 0
+                                                        }
+                                                    ],
+                                                    "min": "",
+                                                    "max": ""
+                                                },
+                                                "layout_5d3f428ac72b9": {
+                                                    "key": "layout_5d3f428ac72b9",
+                                                    "name": "button",
+                                                    "label": "Button",
+                                                    "display": "block",
+                                                    "sub_fields": [
+                                                        {
+                                                            "key": "field_5d3f42d9c72bb",
+                                                            "label": "Content",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d3f4297c72ba",
+                                                            "label": "Button",
+                                                            "name": "btn",
+                                                            "type": "text",
+                                                            "instructions": "",
+                                                            "required": 1,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "default_value": "Click here!",
+                                                            "placeholder": "Click here!",
+                                                            "prepend": "",
+                                                            "append": "",
+                                                            "maxlength": ""
+                                                        },
+                                                        {
+                                                            "key": "field_5d3f466ee8292",
+                                                            "label": "Options",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d403ebd89af3",
+                                                            "label": "Options",
+                                                            "name": "opt",
+                                                            "type": "wpsb_element_button",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "btn_type": "default",
+                                                            "btn_fill": "solid",
+                                                            "btn_size": "small",
+                                                            "btn_align": "deafult",
+                                                            "border_type": "none",
+                                                            "border_width_top": 0,
+                                                            "border_width_right": 0,
+                                                            "border_width_bottom": 0,
+                                                            "border_width_left": 0,
+                                                            "border_radius_top": 5,
+                                                            "border_radius_right": 5,
+                                                            "border_radius_bottom": 5,
+                                                            "border_radius_left": 5,
+                                                            "icon_position": "right"
+                                                        }
+                                                    ],
+                                                    "min": "",
+                                                    "max": ""
+                                                },
+                                                "layout_5d5fff1776f50": {
+                                                    "key": "layout_5d5fff1776f50",
+                                                    "name": "embed",
+                                                    "label": "Embed (Video, Audio, ...)",
+                                                    "display": "block",
+                                                    "sub_fields": [
+                                                        {
+                                                            "key": "field_5d5fff2376f51",
+                                                            "label": "Content",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d5fff2f76f52",
+                                                            "label": "Embed",
+                                                            "name": "ebd",
+                                                            "type": "oembed",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "width": "",
+                                                            "height": ""
+                                                        }
+                                                    ],
+                                                    "min": "",
+                                                    "max": ""
+                                                },
+                                                "layout_5d60385227751": {
+                                                    "key": "layout_5d60385227751",
+                                                    "name": "ifb",
+                                                    "label": "Info Box",
+                                                    "display": "block",
+                                                    "sub_fields": [
+                                                        {
+                                                            "key": "field_5d60385a27752",
+                                                            "label": "Content",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d60387127753",
+                                                            "label": "What do you want to display?",
+                                                            "name": "show",
+                                                            "type": "select",
+                                                            "instructions": "",
+                                                            "required": 1,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "choices": {
+                                                                "all_posts": "All Articles",
+                                                                "posts": "Specific Articles",
+                                                                "all_products": "All Products",
+                                                                "products": "Specific Products",
+                                                                "all_ebooks": "All E-books",
+                                                                "ebooks": "Specific E-books"
+                                                            },
+                                                            "default_value": false,
+                                                            "allow_null": 0,
+                                                            "multiple": 0,
+                                                            "ui": 0,
+                                                            "return_format": "value",
+                                                            "ajax": 0,
+                                                            "placeholder": ""
+                                                        },
+                                                        {
+                                                            "key": "field_5d6038e527754",
+                                                            "label": "Articles",
+                                                            "name": "posts",
+                                                            "type": "group",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": [
+                                                                [
+                                                                    {
+                                                                        "field": "field_5d60387127753",
+                                                                        "operator": "==",
+                                                                        "value": "posts"
+                                                                    }
+                                                                ]
+                                                            ],
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "layout": "row",
+                                                            "sub_fields": [
+                                                                {
+                                                                    "key": "field_5d60390527755",
+                                                                    "label": "Select Itens",
+                                                                    "name": "list",
+                                                                    "type": "post_object",
+                                                                    "instructions": "",
+                                                                    "required": 1,
+                                                                    "conditional_logic": 0,
+                                                                    "wrapper": {
+                                                                        "width": "",
+                                                                        "class": "",
+                                                                        "id": ""
+                                                                    },
+                                                                    "post_type": [
+                                                                        "post"
+                                                                    ],
+                                                                    "taxonomy": "",
+                                                                    "allow_null": 0,
+                                                                    "multiple": 1,
+                                                                    "return_format": "id",
+                                                                    "ui": 1
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "key": "field_5d60426df59c9",
+                                                            "label": "Products",
+                                                            "name": "pro",
+                                                            "type": "group",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": [
+                                                                [
+                                                                    {
+                                                                        "field": "field_5d60387127753",
+                                                                        "operator": "==",
+                                                                        "value": "products"
+                                                                    }
+                                                                ]
+                                                            ],
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "layout": "row",
+                                                            "sub_fields": [
+                                                                {
+                                                                    "key": "field_5d60426df59ca",
+                                                                    "label": "Select Itens",
+                                                                    "name": "list",
+                                                                    "type": "post_object",
+                                                                    "instructions": "",
+                                                                    "required": 1,
+                                                                    "conditional_logic": 0,
+                                                                    "wrapper": {
+                                                                        "width": "",
+                                                                        "class": "",
+                                                                        "id": ""
+                                                                    },
+                                                                    "post_type": [
+                                                                        "wpsb-product"
+                                                                    ],
+                                                                    "taxonomy": "",
+                                                                    "allow_null": 0,
+                                                                    "multiple": 1,
+                                                                    "return_format": "id",
+                                                                    "ui": 1
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "key": "field_5d60430c726f3",
+                                                            "label": "E-books",
+                                                            "name": "ebo",
+                                                            "type": "group",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": [
+                                                                [
+                                                                    {
+                                                                        "field": "field_5d60387127753",
+                                                                        "operator": "==",
+                                                                        "value": "ebooks"
+                                                                    }
+                                                                ]
+                                                            ],
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "layout": "row",
+                                                            "sub_fields": [
+                                                                {
+                                                                    "key": "field_5d60430c726f4",
+                                                                    "label": "Select Itens",
+                                                                    "name": "list",
+                                                                    "type": "post_object",
+                                                                    "instructions": "",
+                                                                    "required": 1,
+                                                                    "conditional_logic": 0,
+                                                                    "wrapper": {
+                                                                        "width": "",
+                                                                        "class": "",
+                                                                        "id": ""
+                                                                    },
+                                                                    "post_type": [
+                                                                        "wpsb-ebook"
+                                                                    ],
+                                                                    "taxonomy": "",
+                                                                    "allow_null": 0,
+                                                                    "multiple": 1,
+                                                                    "return_format": "id",
+                                                                    "ui": 1
+                                                                }
+                                                            ]
+                                                        },
+                                                        {
+                                                            "key": "field_5d61453ea8ddf",
+                                                            "label": "Quantity of items",
+                                                            "name": "qtd",
+                                                            "type": "number",
+                                                            "instructions": "",
+                                                            "required": 1,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "default_value": 8,
+                                                            "placeholder": "",
+                                                            "prepend": "",
+                                                            "append": "",
+                                                            "min": 1,
+                                                            "max": 24,
+                                                            "step": ""
+                                                        },
+                                                        {
+                                                            "key": "field_5dc02a0676074",
+                                                            "label": "Options",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5dc02a1676075",
+                                                            "label": "Options",
+                                                            "name": "opt",
+                                                            "type": "wpsb_info_box",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "horizontal_aligment": "default"
+                                                        }
+                                                    ],
+                                                    "min": "",
+                                                    "max": ""
+                                                },
+                                                "layout_5d629104d988a": {
+                                                    "key": "layout_5d629104d988a",
+                                                    "name": "t-capt",
+                                                    "label": "Capture | Wolf WP",
+                                                    "display": "block",
+                                                    "sub_fields": [
+                                                        {
+                                                            "key": "field_5d629110d988b",
+                                                            "label": "Content",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d6291ffb617f",
+                                                            "label": "Use Top\/Footer Capture?",
+                                                            "name": "use_top",
+                                                            "type": "true_false",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "message": "",
+                                                            "default_value": 0,
+                                                            "ui": 1,
+                                                            "ui_on_text": "",
+                                                            "ui_off_text": ""
+                                                        },
+                                                        {
+                                                            "key": "field_5d62d3a1dfa08",
+                                                            "label": "Options",
+                                                            "name": "",
+                                                            "type": "tab",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "placement": "top",
+                                                            "endpoint": 0
+                                                        },
+                                                        {
+                                                            "key": "field_5d62d3aadfa09",
+                                                            "label": "Options",
+                                                            "name": "opt",
+                                                            "type": "wpsb_cap_form",
+                                                            "instructions": "",
+                                                            "required": 0,
+                                                            "conditional_logic": 0,
+                                                            "wrapper": {
+                                                                "width": "",
+                                                                "class": "",
+                                                                "id": ""
+                                                            },
+                                                            "aligment": "horizontal"
+                                                        }
+                                                    ],
+                                                    "min": "",
+                                                    "max": ""
+                                                }
+                                            },
+                                            "button_label": "Add Element",
+                                            "min": "",
+                                            "max": ""
+                                        },
+                                        {
+                                            "key": "field_5d387127cfb32",
+                                            "label": "Options",
+                                            "name": "",
+                                            "type": "tab",
+                                            "instructions": "",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "placement": "top",
+                                            "endpoint": 0
+                                        },
+                                        {
+                                            "key": "field_5d3b43de8ab3b",
+                                            "label": "Options",
+                                            "name": "opt",
+                                            "type": "wpsb_column",
+                                            "instructions": "",
+                                            "required": 0,
+                                            "conditional_logic": 0,
+                                            "wrapper": {
+                                                "width": "",
+                                                "class": "",
+                                                "id": ""
+                                            },
+                                            "width": 101,
+                                            "vertical_aligment": "default",
+                                            "html_tag": "default",
+                                            "bg_color_1": "",
+                                            "bg_color_2": "",
+                                            "text_color": "",
+                                            "m_content_align": "default"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "key": "field_5d3dedcdd02b9",
+                                    "label": "Options",
+                                    "name": "",
+                                    "type": "tab",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "placement": "top",
+                                    "endpoint": 0
+                                },
+                                {
+                                    "key": "field_5d3dee17d0bef",
+                                    "label": "Options",
+                                    "name": "opt",
+                                    "type": "wpsb_row",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "horizontal_aligment": "default"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_5d39b5ab932f8",
+                            "label": "Options",
+                            "name": "",
+                            "type": "tab",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "placement": "top",
+                            "endpoint": 0
+                        },
+                        {
+                            "key": "field_5d3b4b305fdd3",
+                            "label": "Options",
+                            "name": "opt",
+                            "type": "wpsb_section",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "content_width": "boxed",
+                            "column_spacing": "default",
+                            "height": "default",
+                            "row_position": "default",
+                            "column_position": "default",
+                            "html_tag": "default",
+                            "bg_color_1": "",
+                            "bg_color_2": "",
+                            "bg_position": "center center",
+                            "bg_attachment": "scroll",
+                            "bg_arepeat": "no-repeat",
+                            "bg_size": "cover",
+                            "bg_overlay_color_1": "",
+                            "bg_overlay_color_2": "",
+                            "bg_overlay_opacity": "0.7",
+                            "bg_overlay_blend_mode": "normal",
+                            "text_color": "",
+                            "margin_top": 0,
+                            "margin_right": 0,
+                            "margin_bottom": 0,
+                            "margin_left": 0,
+                            "padding_top": 60,
+                            "padding_right": 0,
+                            "padding_bottom": 60,
+                            "padding_left": 0,
+                            "bg_repeat": "no-repeat"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_5d6a88a50e78c": {
+                    "key": "layout_5d6a88a50e78c",
+                    "name": "t-warbar",
+                    "label": "Warning Bar | Wolf WP",
+                    "display": "block",
+                    "sub_fields": [],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_5d238fcae8f6a": {
+                    "key": "layout_5d238fcae8f6a",
+                    "name": "t-navbar",
+                    "label": "Nav Bar | Wolf WP",
+                    "display": "block",
+                    "sub_fields": [],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_5d41856ea9c4d": {
+                    "key": "layout_5d41856ea9c4d",
+                    "name": "t-footer",
+                    "label": "Footer | Wolf WP",
+                    "display": "block",
+                    "sub_fields": [],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "button_label": "Add Section",
+            "min": "",
+            "max": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-wpsb-main.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content",
+        "discussion",
+        "featured_image"
+    ],
+    "active": true,
+    "description": "",
+    "modified": 1601300273
+}

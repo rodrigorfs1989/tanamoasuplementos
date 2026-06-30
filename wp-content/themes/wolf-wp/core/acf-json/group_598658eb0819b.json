@@ -1,0 +1,50 @@
+{
+    "key": "group_598658eb0819b",
+    "title": "Page - Mirror",
+    "fields": [
+        {
+            "key": "field_598658feffe89",
+            "label": "Page Link",
+            "name": "page-camouflage_link",
+            "type": "url",
+            "instructions": "<strong style=\"color: #FF3333; font-size: 25px;\">!! ATTENTION !!<\/strong> \r\n<br>\r\n1) <strong style=\"font-size: 18px;\"># DO NOT USE FOR AFFILIATE LINKS #<\/strong> \r\n<br>\r\nAffiliate links are redirect addresses, not normal pages. The camouflage of the theme was made for normal pages.\r\n<br><br>\r\n2) Some sites block your content copy. For these cases, the Camouflage Page will not work. When this happens, you will see a page completely blank or with some error message.\r\n<br><br>\r\n3) This functionality formerly called the \"Camouflage Page\" from version 1.2.0 came to be called the \"Mirror Page\".",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "http:\/\/www.example,com"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-camouflage.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content",
+        "excerpt",
+        "discussion",
+        "comments",
+        "format",
+        "featured_image",
+        "categories",
+        "tags",
+        "send-trackbacks"
+    ],
+    "active": true,
+    "description": "",
+    "modified": 1601296236
+}

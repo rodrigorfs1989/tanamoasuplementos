@@ -1,0 +1,54 @@
+{
+    "key": "group_5b3299b2453ec",
+    "title": "Widget - Special Link",
+    "fields": [
+        {
+            "key": "field_5b3299e842b35",
+            "label": "Background Color",
+            "name": "widget-slink_bgcolor",
+            "type": "color_picker",
+            "instructions": "Pattern: #343434",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#343434"
+        },
+        {
+            "key": "field_5c5340d8eeae4",
+            "label": "Text Color",
+            "name": "widget-slink_textcolor",
+            "type": "color_picker",
+            "instructions": "Pattern: #ffffff",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "#ffffff"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "widget",
+                "operator": "==",
+                "value": "wolfwp_link_special"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1601296247
+}

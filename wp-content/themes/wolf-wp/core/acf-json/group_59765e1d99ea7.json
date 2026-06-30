@@ -1,0 +1,60 @@
+{
+    "key": "group_59765e1d99ea7",
+    "title": "License",
+    "fields": [
+        {
+            "key": "field_59765e34cb036",
+            "label": "Activation key",
+            "name": "licence_key",
+            "type": "text",
+            "instructions": "Enter your license key here in Wolf WP <a href=\"https:\/\/www.painel.wolfwp.com.br\/admin\/login\" target=\"_blank\">Member Area.<\/a>",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_5e8ced0366ca9",
+            "label": "Tutorials",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<a href=\"https:\/\/www.painel.wolfwp.com.br\/admin\/masterkey\/view\/\" target=\"_blank\">How to Activate the License Key on a Website?<\/a>\r\n\r\n<a href=\"https:\/\/www.painel.wolfwp.com.br\/admin\/masterkey\/view\/\" target=\"_blank\">How do I remove the license key from a website?<\/a>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "wolfwp-license"
+            }
+        ]
+    ],
+    "menu_order": 1,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1601296369
+}

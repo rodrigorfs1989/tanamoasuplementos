@@ -1,0 +1,111 @@
+{
+    "key": "group_59dad2f0520ca",
+    "title": "JavaScript",
+    "fields": [
+        {
+            "key": "field_5b6758f1afa12",
+            "label": "Description",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "Use this option to enter your codes into JavaScript.\r\n<strong style=\"color: #FF3333;\">ATTENTION!<\/strong> \r\n#1 Be careful not to insert any malicious code that might compromise the security of your site.\r\n#2 These codes will appear throughout your site.\r\n#3 Do not enter <strong style=\"color: #FF3333;\">CSS codes<\/strong> here. To do this, use the option: Appereance > Customize > Additional CSS",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_5b675878c6ade",
+            "label": "Head",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b6758aa66ca0",
+            "label": "Codes",
+            "name": "wwp_script-head",
+            "type": "textarea",
+            "instructions": "The content is inserted inside the \"head\".",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "<script>Do not forget to insert tags along with your code<\/script>",
+            "maxlength": "",
+            "rows": 15,
+            "new_lines": ""
+        },
+        {
+            "key": "field_5b675881c6adf",
+            "label": "Body",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_5b6758cc66ca1",
+            "label": "Codes",
+            "name": "wwp_script-footer",
+            "type": "textarea",
+            "instructions": "The content is inserted inside the \"body\".",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "<script>Do not forget to insert tags along with your code<\/script>",
+            "maxlength": "",
+            "rows": 15,
+            "new_lines": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "wolfwp-custom-codes"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1601296220
+}

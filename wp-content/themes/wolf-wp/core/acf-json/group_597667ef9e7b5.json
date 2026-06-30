@@ -1,0 +1,43 @@
+{
+    "key": "group_597667ef9e7b5",
+    "title": "Footer",
+    "fields": [
+        {
+            "key": "field_597667f52dc8f",
+            "label": "Text Copyright",
+            "name": "text-copy-footer",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "&copy; Wolf WP. Made in<i class=\"fas fa-heart\"><\/i><a href=\"https:\/\/www.lp.wolfwp.com.br\/\" target=\"_blank\">Wolf WP.<\/a>",
+            "placeholder": "&copy; Wolf WP. Made in<i class=\"fas fa-heart\"><\/i><a href=\"https:\/\/www.lp.wolfwp.com.br\/\" target=\"_blank\">Wolf WP.<\/a>",
+            "prepend": "",
+            "append": "",
+            "maxlength": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "wolfwp-license"
+            }
+        ]
+    ],
+    "menu_order": 4,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": false,
+    "description": "",
+    "modified": 1601296381
+}

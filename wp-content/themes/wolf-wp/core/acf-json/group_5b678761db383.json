@@ -1,0 +1,75 @@
+{
+    "key": "group_5b678761db383",
+    "title": "Useful links",
+    "fields": [
+        {
+            "key": "field_5c140f5cedcd7",
+            "label": "General",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<a href=\"https:\/\/www.lp.wolfwp.com.br\/afiliados\/\" target=\"_blank\" style=\"font-size: 16px;\">Become an Affiliate<\/a>\r\n\r\n<a href=\"https:\/\/www.painel.wolfwp.com.br\/admin\/login\" target=\"_blank\">Members Area<\/a>\r\n\r\n<a href=\"https:\/\/www.demo.wolfwp.com.br\/\" target=\"_blank\">Wolf WP Demo<\/a>\r\n\r\n<a href=\"https:\/\/www.lp.wolfwp.com.br\/\" target=\"_blank\">Sales page<\/a>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_5b67877a77235",
+            "label": "Video Tutorials",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<a href=\"https:\/\/www.painel.wolfwp.com.br\/admin\/doc\/intro\/\" target=\"_blank\">Members Area<\/a>\r\n\r\n<a href=\"https:\/\/www.youtube.com\/channel\/UCI5r7N_Eew_Hy0uHwf7bBug?sub_confirmation=1\" target=\"_blank\">New Channel on YouTube<\/a>\r\n\r\n<a href=\"https:\/\/www.youtube.com\/channel\/UCcI-BJVnhVfUfVph-lBioUw?sub_confirmation=1\" target=\"_blank\">Old Channel on YouTube<\/a>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_5d00560217800",
+            "label": "Support",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "<a href=\"https:\/\/www.painel.wolfwp.com.br\/admin\/forum\/views\/\" target=\"_blank\">Members area | Support Forum<\/a>",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "wolfwp-links"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "modified": 1601296245
+}

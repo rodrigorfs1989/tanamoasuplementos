@@ -1,0 +1,219 @@
+@charset "UTF-8";
+
+#adminmenu .menu-icon-wpsb-product .wp-menu-image:before,
+
+#adminmenu .menu-icon-wpsb-ebook .wp-menu-image:before{
+    color: #fff;
+    background-color: #663399;
+    padding: 5px;
+    border-radius: 50px;
+    opacity: .8;
+}
+
+#adminmenu .menu-icon-wpsb-product.opensub .wp-menu-image:before,
+#adminmenu .menu-icon-wpsb-product.wp-menu-open .wp-menu-image:before,
+#adminmenu .menu-icon-wpsb-product:hover .wp-menu-image:before,
+#adminmenu .menu-icon-wpsb-product:focus .wp-menu-image:before,
+
+#adminmenu .menu-icon-wpsb-ebook.opensub .wp-menu-image:before,
+#adminmenu .menu-icon-wpsb-ebook.wp-menu-open .wp-menu-image:before,
+#adminmenu .menu-icon-wpsb-ebook:hover .wp-menu-image:before,
+#adminmenu .menu-icon-wpsb-ebook:focus .wp-menu-image:before{
+    color: #fff;
+    opacity: 1;
+}
+
+.acf-input select, 
+.acf-input .select2{
+    max-width: 300px;
+}
+
+.acf-fc-layout-handle .sub-title:before{
+    content: "| ";
+    display: inline-block;
+    margin: 0 10px;
+}
+
+/* ACF FIELDS */
+.wpsb-acf-input-container *{
+    box-sizing: border-box;
+}
+
+.wpsb-acf-input-container {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-right: auto;
+    margin-left: auto;
+    position: relative;
+    width: 100%;
+}
+
+.wpsb-acf-input-row{
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+}
+
+.wpsb-acf-input-row.-jus-con-center{
+    justify-content: center;
+}
+
+.wpsb-acf-input-row.-toggle-action h3{
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    background: #f0f0f0;
+    font-size: .8rem;
+    font-weight: 600;
+    position: relative;
+    cursor: pointer;
+    border: solid 1px #dfdfdf;
+}
+
+.wpsb-acf-input-row.-toggle-action h3::before{
+    float: right;
+    font-family: dashicons;
+    line-height: 1;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: none;
+    text-rendering: auto;
+    font-size: 20px;
+    text-align: center;
+    content: "\f139";
+}
+
+.wpsb-acf-input-row.-toggle-action.-active h3::before{
+    content: "\f140";
+}
+
+.wpsb-acf-input-container > .panel-hidden{
+    display: none;
+    width: 100%;
+    padding: 15px;
+    border: solid 1px #dfdfdf;
+    border-top: none;
+}
+
+.wpsb-acf-input-container > .panel-hidden h4{
+    font-size: 16px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.wpsb-acf-input-container > .panel-hidden > .wpsb-acf-input-row:not(:last-child){
+    margin-bottom: 20px;
+}
+
+.wpsb-acf-input-row.panel-hidden.-active{
+    display: flex;
+}
+
+.wpsb-acf-input-column{
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    position: relative;
+    min-height: 1px;
+    border: dashed 2px #f0f0f0;
+    padding: 15px;
+}
+
+.wpsb-acf-input-column:not(:last-child) {
+    border-right: none;
+}
+
+.wpsb-acf-input-column.hide{
+    display: none;
+}
+
+.wpsb-acf-input-column .acf-label{
+    width: 100%;
+}
+
+.wpsb-acf-input-divider{
+    display: block;
+    width: 100%;
+    border-top: solid 1px #eee;
+    margin: 30px 0 0 0;
+    padding: 15px 0;
+}
+
+.wpsb-acf-input-divider h3{
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/*Grid*/
+.wpsb-acf-col-1{
+    width: 8.333333%;
+}
+
+.wpsb-acf-col-2{
+    width: 16.666667%;
+}
+
+.wpsb-acf-col-3{
+    width: 25%;
+}
+
+.wpsb-acf-col-4{
+    width: 33.333333%;
+}
+
+.wpsb-acf-col-5{
+    width: 41.666667%;
+}
+
+.wpsb-acf-col-6{
+    width: 50%;
+}
+
+.wpsb-acf-col-7{
+    width: 58.333333%;
+}
+
+.wpsb-acf-col-8{
+    width: 66.666667%;
+}
+
+.wpsb-acf-col-9{
+    width: 75%;
+}
+
+.wpsb-acf-col-10{
+    width: 83.333333%;
+}
+
+.wpsb-acf-col-11{
+    width: 91.666667%;
+}
+
+.wpsb-acf-col-12{
+    width: 100%;
+}
+
+@media (max-width: 767px) {
+    .wpsb-acf-input-row{
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+
+    .wpsb-acf-input-column{
+        width: 100%;
+    }
+}
